@@ -1,0 +1,6 @@
+{
+  "name": "Resonance",
+  "description": "Musician life and studio tycoon simulator (2000-2030) with genre-driven eras, chart vs. critic mechanics, and BitLife-style career events.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
